@@ -1,0 +1,15 @@
+langchain-groq
+faiss-cpu
+crewai
+crewai[tools]
+serper-toolkit
+pypdf2
+python-dotenv
+setuptools
+sentence-transformers
+huggingface
+setuptools
+load_dotenv
+langchain-community
+crewai[google-genai]
+pypdf
